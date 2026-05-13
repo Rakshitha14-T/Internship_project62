@@ -7,6 +7,7 @@
     <uses-feature android:name="android.hardware.camera" android:required="false" />
     <uses-permission android:name="android.permission.CAMERA" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
 
     <application
         android:allowBackup="true"
@@ -17,8 +18,8 @@
         android:theme="@style/Theme.MyApplication">
 
         <provider
-            android:name="com.example.myapplication.utils.ComposeFileProvider"
-            android:authorities="com.example.myapplication.fileprovider"
+            android:name="com.jeevan.kashtakala.utils.ComposeFileProvider"
+            android:authorities="com.jeevan.kashtakala.fileprovider"
             android:exported="false"
             android:grantUriPermissions="true">
             <meta-data
@@ -26,9 +27,6 @@
                 android:resource="@xml/file_paths" />
         </provider>
 
-        <meta-data
-            android:name="com.google.android.geo.API_KEY"
-            android:value="${MAPS_API_KEY}" />
 
         <meta-data
             android:name="com.google.android.gms.version"

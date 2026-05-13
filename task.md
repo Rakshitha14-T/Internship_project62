@@ -1,0 +1,29 @@
+# Tasks - Project 62 Transformation
+
+- [ ] Identity & Branding
+    - [ ] Update strings.xml (App name)
+    - [ ] Update Color.kt (Wood theme)
+    - [ ] Update Theme.kt
+    - [ ] Update Typography
+- [ ] Navigation & Core
+    - [ ] Update AppDestinations in MainActivity.kt
+    - [ ] Update NavHost routes
+- [ ] Data Layer
+    - [ ] Create Quote and Estimate entities
+    - [ ] Create DAOs
+    - [ ] Update Room Database
+- [ ] UI Screens
+    - [ ] Transform Splash Screen
+    - [ ] Transform Dashboard Screen
+    - [ ] Create Catalog Screen
+    - [ ] Create Estimator Screen
+    - [ ] Create Quote Generator Screen
+    - [ ] Create Portfolio Screen
+    - [ ] Transform Profile Screen
+- [ ] Cleanup
+    - [ ] Remove old Project 80 screens
+    - [ ] Remove old ViewModels
+- [ ] Verification
+    - [ ] Test calculations
+    - [ ] Test Room persistence
+    - [ ] Test Firebase uploads

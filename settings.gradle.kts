@@ -19,6 +19,24 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "My Application"
+rootProject.name = "KashtaKala"
+
+// App modules
 include(":app")
- 
+
+// Core modules
+include(":core:ui")
+include(":core:common")
+include(":core:domain")
+include(":core:database")
+include(":core:network")
+
+// Feature modules (shared)
+include(":feature:auth")
+include(":feature:dashboard")
+include(":feature:profile")
+include(":feature:camera")
+
+// Feature modules (project-specific)
+include(":feature:waste-tracking")
+include(":feature:furniture-catalog")

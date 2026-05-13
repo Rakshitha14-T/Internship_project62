@@ -3,15 +3,16 @@ plugins {
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.google.services)
-    alias(libs.plugins.secrets)
+    id("com.google.android.libraries.mapsplatform.secrets-gradle-plugin")
+    // Removed googleMapsSecrets as Google Maps is being removed for Kashta-Kala
 }
 
 android {
-    namespace = "com.example.myapplication"
+    namespace = "com.jeevan.kashtakala"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.myapplication"
+        applicationId = "com.jeevan.kashtakala"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
@@ -62,11 +63,10 @@ dependencies {
     implementation(libs.firebase.firestore)
     implementation(libs.firebase.storage)
 
-    // Google Maps & Auth
+    // Auth & Utilities
+    implementation(libs.play.services.auth)
     implementation(libs.play.services.maps)
     implementation(libs.play.services.location)
-    implementation(libs.play.services.auth)
-    implementation(libs.maps.compose)
     implementation(libs.androidx.credentials)
     implementation(libs.androidx.credentials.play.services.auth)
     implementation(libs.googleid)

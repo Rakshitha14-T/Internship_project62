@@ -1,41 +1,41 @@
 {
   "project_info": {
-    "project_number": "754346873724",
-    "project_id": "mindmatrix-project-72756",
-    "storage_bucket": "mindmatrix-project-72756.firebasestorage.app"
+    "project_number": "726652649149",
+    "project_id": "mindmatrix-project-62",
+    "storage_bucket": "mindmatrix-project-62.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:754346873724:android:5635ba588b53ac73408af9",
+        "mobilesdk_app_id": "1:726652649149:android:08801354d7a8c22c4f01d4",
         "android_client_info": {
-          "package_name": "com.example.myapplication"
+          "package_name": "com.jeevan.kashtakala"
         }
       },
       "oauth_client": [
         {
-          "client_id": "754346873724-710jh6p767ebr3churmohm55o0cq350b.apps.googleusercontent.com",
+          "client_id": "726652649149-6hskp7khj0iqsk303ctbha1qj98trgr8.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "com.example.myapplication",
+            "package_name": "com.jeevan.kashtakala",
             "certificate_hash": "d0746c61882df712632374c4ec0b16b59c874ff9"
           }
         },
         {
-          "client_id": "754346873724-1cavdan2kgvisd6p22cdeidu8mmav0jh.apps.googleusercontent.com",
+          "client_id": "726652649149-6796fkutiqislbv6b4ji1oreptr3e81m.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyByRkKLQuQBjy6CrQYo6x9kLgp4WJtkfFs"
+          "current_key": "AIzaSyD0jx4qTOgWDNwqM-N9O-3rT2xVLCNJzw4"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "754346873724-1cavdan2kgvisd6p22cdeidu8mmav0jh.apps.googleusercontent.com",
+              "client_id": "726652649149-6796fkutiqislbv6b4ji1oreptr3e81m.apps.googleusercontent.com",
               "client_type": 3
             }
           ]
