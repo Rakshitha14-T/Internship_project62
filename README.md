@@ -52,7 +52,7 @@ A digital showroom to showcase your masterpieces.
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Jeevan007-svg/Mindmatrix_project_62.git
+   git clone https://github.com/Rakshitha14-T/Internship_project62
    ```
 2. Open the project in Android Studio.
 3. Sync Gradle and run on an Emulator or Physical Device.
@@ -60,7 +60,7 @@ A digital showroom to showcase your masterpieces.
 ---
 
 ## 👤 Credits
-Developed with ❤️ for **Jeevan** to support the traditional woodcraft industry.
+Developed with ❤️ for **T Rakshitha** to support the traditional woodcraft industry.
 
 ---
 *© 2026 Kashta-Kala Team. All Rights Reserved.*
